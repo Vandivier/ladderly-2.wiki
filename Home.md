@@ -16,3 +16,4 @@ TODO: implement DEV SOP here. Maybe when it gets bigger split into several docs 
 ### Understanding the Architecture
 
 1. https://daveceddia.com/what-is-a-thunk/
+2. husky and more: https://www.robertcooper.me/using-eslint-and-prettier-in-a-typescript-project
